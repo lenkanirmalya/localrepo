@@ -1,3 +1,2 @@
 # This is my local repo
-<br>
-# This is a new feature
+<br>This is a new feature
