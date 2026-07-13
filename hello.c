@@ -2,6 +2,6 @@
 
 int main() {
     printf("Hello, World!\n");
-    printf("Jay Jay Balabhadra!\n");
+    printf("Jay Jahannath!\n");
     return 0;
 }
